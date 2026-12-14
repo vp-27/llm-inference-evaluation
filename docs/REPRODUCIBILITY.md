@@ -17,8 +17,8 @@ Do not update old manifests to make them accept cleaned source. Their hashes des
 | `policy-screen-8b-thinking-001` | Ollama thinking screen, 96/96 | `f9b201a` |
 | `policy-8b-calibration-001` | Main MLX context/cached/LoRA comparison | `ac3f2a8` |
 | `policy-8b-thinking-probe-001` | Saved adapter's 24-case thinking pilot | `3e36dd6` preserves the code used by its request fingerprints |
-| `policy-8b-rule-training-001` | Explanation-supervision training and evaluation | `policy-study-v1` |
-| `policy-compact-001` | Incomplete compact-policy pilot, 13/24 collected | `policy-study-v1` |
+| `policy-8b-rule-training-001` | Explanation-supervision training and evaluation | `3e36dd6` |
+| `policy-compact-001` | Incomplete compact-policy pilot, 13/24 collected | `3e36dd6` |
 
 For runs with a manifest source-hash map, the listed commit was checked against every recorded source hash. The adapter-thinking probe has per-request execution fingerprints instead of a manifest source-hash map. Historical commits remain available in Git.
 
