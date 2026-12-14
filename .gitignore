@@ -1,0 +1,22 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local experiment outputs and model artifacts
+results/
+*.safetensors
+*.gguf
+
+# OS and editor noise
+.DS_Store
+*.log

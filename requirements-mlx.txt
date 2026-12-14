@@ -1,0 +1,5 @@
+# Primary runtime versions used by this study. Other resolved packages are recorded per run.
+mlx-lm[train]==0.32.2
+mlx==0.32.4
+transformers==5.21.0
+tokenizers==0.23.3

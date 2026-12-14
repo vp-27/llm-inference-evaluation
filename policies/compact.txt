@@ -1,0 +1,17 @@
+Apply the FIRST matching rule to the ticket. Reply with exactly one queue code.
+Infer issue: compromised account=security; unavailable service=outage; inability to access account=access.
+enterprise=enterprise plan; organization=multiple affected people; blocked=cannot continue work; age_days=elapsed issue days.
+In rules, & means AND; comma-separated values mean OR.
+
+issue=security -> SEC
+issue=outage & scope=organization -> INC
+issue=refund & age_days>30 -> CAR
+issue=charge,refund -> BIL
+issue=delivery & age_days>30 -> CAR
+issue=delivery -> SHP
+issue=bug,outage & tier=enterprise & impact=blocked -> INC
+issue=bug,outage -> TEC
+issue=access & tier=enterprise & impact=blocked -> TEC
+issue=access,howto -> CAR
+
+Queue meanings: SEC security; INC incidents; BIL billing; SHP shipping; TEC technical support; CAR customer care.
